@@ -1,7 +1,6 @@
-===== Manual Repository =====
+# Manual Repository
 
 In the manual Repository we provide a lot of addition information for all the other repositories. Projects and other related information can also be found at our WIKI or the Website.
 
- * [[https://www.sunriax.at|Website]]
- * [[https://wiki.sunriax.at|Wikipedia]]
-
+* [Website](https://www.sunriax.at)
+* [WIKI](https://wiki.sunriax.at)
